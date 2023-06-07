@@ -1,3 +1,6 @@
+Task details
+https://github.com/Ogspaylab/Paytabs_UI/projects/4
+
 **Task Instruction**
 
 * Please use React JS, Redux, and Saga along with CSS frameworks like Tailwind CSS, Bootstrap, or Material-UI to complete this assignment. 
@@ -8,3 +11,4 @@
 
 
 For hosting the application - You can refer  https://ngrok.com/docs/using-ngrok-with/
+
